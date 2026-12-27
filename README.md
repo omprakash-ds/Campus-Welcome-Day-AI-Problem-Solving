@@ -22,4 +22,4 @@ The plan sets aside ₹1,100 for printed materials and supplies, plus ₹400 for
 
 This is a fictional college assignment based on ten comments and 42 registrations for 100 places. The costs are estimates and the event has no reported outcome.
 
-ChatGPT helped draft the plan and the two example responses. The notebook shows how adding the feedback changed the advice and why the proposed workshops stayed off the poster.
+
